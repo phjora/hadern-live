@@ -1758,7 +1758,7 @@
    "team_label": "U12 2"
   },
   "032N1QA1P0000000VS5489BTVSIO88SN": {
-   "checked": "2026-11-28T12:25:22.576681+00:00",
+   "checked": "2026-11-28T17:45:22.807186+00:00",
    "competition": "FS/EJ/K-FS/M/1",
    "festival": false,
    "festival_hint": false,
@@ -1801,27 +1801,29 @@
    "team_label": "U12 2"
   },
   "032PUV7CM8000000VS5489BUVT7T9F23": {
-   "checked": "2026-11-28T12:40:00.004585+00:00",
+   "checked": "2026-11-28T13:25:00.006160+00:00",
    "competition": "FS/AJ/K-FS/M/1",
    "festival": false,
    "festival_hint": false,
    "guest": "SV Pullach U19",
    "guest_plan": "SV Pullach U19",
-   "halftime": null,
+   "halftime": "0:2",
    "home": "(SG) Großhadern/Sentilo-B./BSC Sendling U19",
    "home_plan": "(SG) Großhadern/Sentilo-B./BSC Sendling U19",
    "id": "032PUV7CM8000000VS5489BUVT7T9F23",
    "kickoff": "2026-11-28T11:00:00+00:00",
    "location": "BSA Ludwig-Hunger-Straße, Kunstrasen 2 | Ludwig-Hunger-Str. 11 | 81375 München",
    "pairing": "(SG) Großhadern/Sentilo-B./BSC Sendling U19 – SV Pullach U19",
-   "result": null,
+   "result": "1:6",
    "st": {
+    "final_sent": true,
     "goals": [],
     "kickoff_sent": true,
     "scores": [],
     "seen": true,
     "statuses": [
-     "scheduled"
+     "scheduled",
+     "acknowledged"
     ]
    },
    "team": "(SG) Großhadern/Sentilo-B./BSC Sendling U19",
