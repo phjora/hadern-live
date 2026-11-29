@@ -495,27 +495,36 @@
    "team_label": "2. Mannschaft"
   },
   "031FNQHE80000000VS5489BUVSJ4CRAP": {
-   "checked": "2026-11-29T12:25:22.921906+00:00",
+   "checked": "2026-11-29T12:45:22.922002+00:00",
    "competition": "113 Kreisklasse 3",
    "festival": false,
    "festival_hint": false,
    "guest": "DJK Pasing 2",
    "guest_plan": "DJK Pasing 2",
-   "halftime": null,
+   "halftime": "0:4",
    "home": "TSV Großhadern 2",
    "home_plan": "TSV Großhadern 2",
    "id": "031FNQHE80000000VS5489BUVSJ4CRAP",
    "kickoff": "2026-11-29T10:00:00+00:00",
    "location": "BSA Ludwig-Hunger-Straße, Kunstrasen 2 | Ludwig-Hunger-Str. 11 | 81375 München",
    "pairing": "TSV Großhadern 2 – DJK Pasing 2",
-   "result": null,
+   "result": "0:6",
    "st": {
-    "goals": [],
+    "final_sent": true,
+    "goals": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
     "kickoff_sent": true,
     "scores": [],
     "seen": true,
     "statuses": [
-     "scheduled"
+     "scheduled",
+     "acknowledged"
     ]
    },
    "team": "TSV Großhadern 2",
@@ -1769,7 +1778,7 @@
    "team_label": "U12 2"
   },
   "032N1QA1P0000000VS5489BTVSIO88SN": {
-   "checked": "2026-11-29T12:01:30.790850+00:00",
+   "checked": "2026-11-29T18:01:30.791783+00:00",
    "competition": "FS/EJ/K-FS/M/1",
    "festival": false,
    "festival_hint": false,
@@ -1796,27 +1805,37 @@
    "team_label": "U10"
   },
   "032OHG7KRK000000VS5489BTVSIO88SN": {
-   "checked": "2026-11-29T12:40:00.001683+00:00",
+   "checked": "2026-11-29T15:25:00.005943+00:00",
    "competition": "FS/DJ/K-FS/M/1",
    "festival": false,
    "festival_hint": false,
    "guest": "TSV Forstenried U12 2",
    "guest_plan": "TSV Forstenried U12 2",
-   "halftime": null,
+   "halftime": "2:1",
    "home": "TSV Großhadern U12 2",
    "home_plan": "TSV Großhadern U12 2",
    "id": "032OHG7KRK000000VS5489BTVSIO88SN",
    "kickoff": "2026-11-29T12:00:00+00:00",
    "location": "BSA Ludwig-Hunger-Straße, Kunstrasen 2 | Ludwig-Hunger-Str. 11 | 81375 München",
    "pairing": "TSV Großhadern U12 2 – TSV Forstenried U12 2",
-   "result": null,
+   "result": "5:2",
    "st": {
-    "goals": [],
+    "final_sent": true,
+    "goals": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
     "kickoff_sent": true,
     "scores": [],
     "seen": true,
     "statuses": [
-     "scheduled"
+     "scheduled",
+     "acknowledged"
     ]
    },
    "team": "TSV Großhadern U12 2",
