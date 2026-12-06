@@ -1,5 +1,5 @@
 {
- "digest_date": "2026-12-05",
+ "digest_date": "2026-12-06",
  "games": {
   "031BSK5UCS000000VS5489BTVUS470OH": {
    "checked": "2026-11-08T16:03:00.740582+00:00",
@@ -1762,17 +1762,30 @@
    "team_label": "U9"
   },
   "032MODB0G8000000VS5489BTVSIO88SN": {
+   "checked": "2026-12-06T12:15:00.004549+00:00",
    "competition": "FS/DJ/K-FS/M/1",
    "festival": false,
    "festival_hint": false,
+   "guest": "TSV Grasbrunn-Neukeferloh U12",
    "guest_plan": "TSV Grasbrunn-Neukeferloh U12",
+   "halftime": "2:3",
+   "home": "TSV Großhadern U12 2",
    "home_plan": "TSV Großhadern U12 2",
    "id": "032MODB0G8000000VS5489BTVSIO88SN",
    "kickoff": "2026-12-06T10:00:00+00:00",
    "location": "BSA Ludwig-Hunger-Straße, Kunstrasen 2 | Ludwig-Hunger-Str. 11 | 81375 München",
    "pairing": "TSV Großhadern U12 2 – TSV Grasbrunn-Neukeferloh U12",
+   "result": "3:5",
    "st": {
-    "goals": []
+    "final_sent": true,
+    "goals": [],
+    "kickoff_sent": true,
+    "scores": [],
+    "seen": true,
+    "statuses": [
+     "scheduled",
+     "acknowledged"
+    ]
    },
    "team": "TSV Großhadern U12 2",
    "team_label": "U12 2"
@@ -1943,5 +1956,5 @@
    "slug": "tsv-grosshadern-u8"
   }
  ],
- "teams_date": "2026-12-05"
+ "teams_date": "2026-12-06"
 }
