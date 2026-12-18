@@ -1882,6 +1882,86 @@
    },
    "team": "(SG) Großhadern/Sentilo-B./BSC Sendling U19",
    "team_label": "U19"
+  },
+  "03317D4G2O000000VS5489BUVVBS2TP8": {
+   "competition": "Vereinsturnier",
+   "festival": true,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern U9 (FB, FJ)",
+   "home_plan": "FC Rot Weiß Oberföhring2",
+   "id": "03317D4G2O000000VS5489BUVVBS2TP8",
+   "kickoff": "2027-01-08T08:10:00+00:00",
+   "location": "",
+   "pairing": "FC Rot Weiß Oberföhring2 – TSV Großhadern U9 (FB, FJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U9",
+   "team_label": "U9"
+  },
+  "03317D4G4G000000VS5489BUVVBS2TP8": {
+   "competition": "Vereinsturnier",
+   "festival": true,
+   "festival_hint": false,
+   "guest_plan": "TSV Forstenried U9 (FB, FJ)",
+   "home_plan": "TSV Großhadern U9 (FB, FJ)",
+   "id": "03317D4G4G000000VS5489BUVVBS2TP8",
+   "kickoff": "2027-01-08T09:20:00+00:00",
+   "location": "",
+   "pairing": "TSV Großhadern U9 (FB, FJ) – TSV Forstenried U9 (FB, FJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U9",
+   "team_label": "U9"
+  },
+  "03317D4G5S000000VS5489BUVVBS2TP8": {
+   "competition": "Vereinsturnier",
+   "festival": true,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern U9 (FB, FJ)",
+   "home_plan": "SC Vierkirchen U9 DHM (FB, FJ)",
+   "id": "03317D4G5S000000VS5489BUVVBS2TP8",
+   "kickoff": "2027-01-08T10:20:00+00:00",
+   "location": "",
+   "pairing": "SC Vierkirchen U9 DHM (FB, FJ) – TSV Großhadern U9 (FB, FJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U9",
+   "team_label": "U9"
+  },
+  "03317D4G6S000000VS5489BUVVBS2TP8": {
+   "competition": "Vereinsturnier",
+   "festival": true,
+   "festival_hint": false,
+   "guest_plan": "TSV Eintracht Karlsfeld U9 2 (FB, FJ)",
+   "home_plan": "TSV Großhadern U9 (FB, FJ)",
+   "id": "03317D4G6S000000VS5489BUVVBS2TP8",
+   "kickoff": "2027-01-08T11:10:00+00:00",
+   "location": "",
+   "pairing": "TSV Großhadern U9 (FB, FJ) – TSV Eintracht Karlsfeld U9 2 (FB, FJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U9",
+   "team_label": "U9"
+  },
+  "03317D4G84000000VS5489BUVVBS2TP8": {
+   "competition": "Vereinsturnier",
+   "festival": true,
+   "festival_hint": false,
+   "guest_plan": "ASV Dachau Weiẞ",
+   "home_plan": "TSV Großhadern U9 (FB, FJ)",
+   "id": "03317D4G84000000VS5489BUVVBS2TP8",
+   "kickoff": "2027-01-08T12:00:00+00:00",
+   "location": "",
+   "pairing": "TSV Großhadern U9 (FB, FJ) – ASV Dachau Weiẞ",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U9",
+   "team_label": "U9"
   }
  },
  "teams": [
