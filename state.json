@@ -1935,12 +1935,12 @@
    "competition": "Vereinsturnier",
    "festival": true,
    "festival_hint": false,
-   "guest_plan": "TSV Eintracht Karlsfeld U9 2 (FB, FJ)",
+   "guest_plan": "TSV Eintracht Karlsfeld U9 3 (FB, FJ)",
    "home_plan": "TSV Großhadern U9 (FB, FJ)",
    "id": "03317D4G6S000000VS5489BUVVBS2TP8",
    "kickoff": "2027-01-08T11:10:00+00:00",
    "location": "",
-   "pairing": "TSV Großhadern U9 (FB, FJ) – TSV Eintracht Karlsfeld U9 2 (FB, FJ)",
+   "pairing": "TSV Großhadern U9 (FB, FJ) – TSV Eintracht Karlsfeld U9 3 (FB, FJ)",
    "st": {
     "goals": []
    },
