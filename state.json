@@ -1,5 +1,5 @@
 {
- "digest_date": "2026-12-18",
+ "digest_date": "2026-12-19",
  "games": {
   "031BSK5UCS000000VS5489BTVUS470OH": {
    "checked": "2026-11-08T16:03:00.740582+00:00",
@@ -1695,18 +1695,78 @@
    "team": "TSV Großhadern U12 2",
    "team_label": "U12 2"
   },
+  "032MB7VCPK000000VS5489BUVT7T9F23": {
+   "competition": "HKM München VR9 U11",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern U10",
+   "home_plan": "TSV Gerberau U10",
+   "id": "032MB7VCPK000000VS5489BUVT7T9F23",
+   "kickoff": "2027-01-09T08:24:00+00:00",
+   "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
+   "pairing": "TSV Gerberau U10 – TSV Großhadern U10",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U10",
+   "team_label": "U10"
+  },
+  "032MB7VCRK000000VS5489BUVT7T9F23": {
+   "competition": "HKM München VR9 U11",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern U10",
+   "home_plan": "MTV München von 1879 e.V.",
+   "id": "032MB7VCRK000000VS5489BUVT7T9F23",
+   "kickoff": "2027-01-09T09:24:00+00:00",
+   "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
+   "pairing": "MTV München von 1879 e.V. – TSV Großhadern U10",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U10",
+   "team_label": "U10"
+  },
+  "032MB7VCS8000000VS5489BUVT7T9F23": {
+   "competition": "HKM München VR9 U11",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Waldtrudering München",
+   "home_plan": "TSV Großhadern U10",
+   "id": "032MB7VCS8000000VS5489BUVT7T9F23",
+   "kickoff": "2027-01-09T10:00:00+00:00",
+   "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
+   "pairing": "TSV Großhadern U10 – TSV Waldtrudering München",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U10",
+   "team_label": "U10"
+  },
   "032MK47DE8000000VS5489BUVT7T9F23": {
+   "checked": "2026-12-19T12:39:00.000787+00:00",
    "competition": "HKM München VR5 U17",
    "festival": false,
    "festival_hint": false,
+   "guest": "TSV Großhadern",
    "guest_plan": "TSV Großhadern",
+   "halftime": null,
+   "home": "FT München-Gern U17",
    "home_plan": "FT München-Gern U17",
    "id": "032MK47DE8000000VS5489BUVT7T9F23",
    "kickoff": "2026-12-19T12:24:00+00:00",
    "location": "Sporthalle Hebertshausen | Freisinger Str. 19 | 85241 Hebertshausen",
    "pairing": "FT München-Gern U17 – TSV Großhadern",
+   "result": "0:4",
    "st": {
-    "goals": []
+    "goals": [],
+    "kickoff_sent": true,
+    "scores": [],
+    "seen": true,
+    "statuses": [
+     "scheduled",
+     "acknowledged"
+    ]
    },
    "team": "TSV Großhadern",
    "team_label": "Erste"
@@ -2036,5 +2096,5 @@
    "slug": "tsv-grosshadern-u8"
   }
  ],
- "teams_date": "2026-12-18"
+ "teams_date": "2026-12-19"
 }
