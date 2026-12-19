@@ -1744,7 +1744,7 @@
    "team_label": "U10"
   },
   "032MK47DE8000000VS5489BUVT7T9F23": {
-   "checked": "2026-12-19T12:39:00.000787+00:00",
+   "checked": "2026-12-19T13:24:22.079222+00:00",
    "competition": "HKM München VR5 U17",
    "festival": false,
    "festival_hint": false,
@@ -1759,7 +1759,13 @@
    "pairing": "FT München-Gern U17 – TSV Großhadern",
    "result": "0:4",
    "st": {
-    "goals": [],
+    "final_sent": true,
+    "goals": [
+     1,
+     2,
+     3,
+     4
+    ],
     "kickoff_sent": true,
     "scores": [],
     "seen": true,
@@ -1772,33 +1778,70 @@
    "team_label": "Erste"
   },
   "032MK47DGG000000VS5489BUVT7T9F23": {
+   "checked": "2026-12-19T14:24:00.002277+00:00",
    "competition": "HKM München VR5 U17",
    "festival": false,
    "festival_hint": false,
+   "guest": "TSV Großhadern",
    "guest_plan": "TSV Großhadern",
+   "halftime": null,
+   "home": "ESV München",
    "home_plan": "ESV München",
    "id": "032MK47DGG000000VS5489BUVT7T9F23",
    "kickoff": "2026-12-19T13:24:00+00:00",
    "location": "Sporthalle Hebertshausen | Freisinger Str. 19 | 85241 Hebertshausen",
    "pairing": "ESV München – TSV Großhadern",
+   "result": "5:1",
    "st": {
-    "goals": []
+    "final_sent": true,
+    "goals": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "kickoff_sent": true,
+    "scores": [],
+    "seen": true,
+    "statuses": [
+     "scheduled",
+     "acknowledged"
+    ]
    },
    "team": "TSV Großhadern",
    "team_label": "Erste"
   },
   "032MK47DHK000000VS5489BUVT7T9F23": {
+   "checked": "2026-12-19T15:00:00.001909+00:00",
    "competition": "HKM München VR5 U17",
    "festival": false,
    "festival_hint": false,
+   "guest": "FC Sportfreunde München U17",
    "guest_plan": "FC Sportfreunde München U17",
+   "halftime": null,
+   "home": "TSV Großhadern",
    "home_plan": "TSV Großhadern",
    "id": "032MK47DHK000000VS5489BUVT7T9F23",
    "kickoff": "2026-12-19T14:00:00+00:00",
    "location": "Sporthalle Hebertshausen | Freisinger Str. 19 | 85241 Hebertshausen",
    "pairing": "TSV Großhadern – FC Sportfreunde München U17",
+   "result": "3:0",
    "st": {
-    "goals": []
+    "final_sent": true,
+    "goals": [
+     1,
+     2,
+     3
+    ],
+    "kickoff_sent": true,
+    "scores": [],
+    "seen": true,
+    "statuses": [
+     "scheduled",
+     "acknowledged"
+    ]
    },
    "team": "TSV Großhadern",
    "team_label": "Erste"
