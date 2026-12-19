@@ -1846,6 +1846,35 @@
    "team": "TSV Großhadern",
    "team_label": "Erste"
   },
+  "032MK47E94000000VS5489BUVT7T9F23": {
+   "checked": "2026-12-19T16:02:00.002287+00:00",
+   "competition": "HKM München VR5 U17",
+   "festival": false,
+   "festival_hint": false,
+   "guest": "FC Phönix München",
+   "guest_plan": "FC Phönix München",
+   "halftime": null,
+   "home": "TSV Großhadern",
+   "home_plan": "TSV Großhadern",
+   "id": "032MK47E94000000VS5489BUVT7T9F23",
+   "kickoff": "2026-12-19T15:02:00+00:00",
+   "location": "Sporthalle Hebertshausen | Freisinger Str. 19 | 85241 Hebertshausen",
+   "pairing": "TSV Großhadern – FC Phönix München",
+   "result": "3:4",
+   "st": {
+    "final_sent": true,
+    "goals": [],
+    "kickoff_sent": true,
+    "scores": [],
+    "seen": true,
+    "statuses": [
+     "scheduled",
+     "finished"
+    ]
+   },
+   "team": "TSV Großhadern",
+   "team_label": "Erste"
+  },
   "032MLP0CRO000000VS5489BTVSIO88SN": {
    "competition": "FS/FJ/K-FS/M/1",
    "festival": true,
