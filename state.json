@@ -1875,6 +1875,35 @@
    "team": "TSV Großhadern",
    "team_label": "Erste"
   },
+  "032MK47EM0000000VS5489BUVT7T9F23": {
+   "checked": "2026-12-19T17:01:01.555819+00:00",
+   "competition": "HKM München VR5 U17",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern",
+   "halftime": null,
+   "home_plan": "FC Teutonia U17",
+   "id": "032MK47EM0000000VS5489BUVT7T9F23",
+   "kickoff": "2026-12-19T15:38:00+00:00",
+   "location": "Sporthalle Hebertshausen | Freisinger Str. 19 | 85241 Hebertshausen",
+   "pairing": "FC Teutonia U17 – TSV Großhadern",
+   "result": "2:0",
+   "st": {
+    "final_sent": true,
+    "goals": [
+     1,
+     2
+    ],
+    "kickoff_sent": true,
+    "seen": true,
+    "statuses": [
+     "acknowledged"
+    ],
+    "whistle_sent": true
+   },
+   "team": "TSV Großhadern",
+   "team_label": "Erste"
+  },
   "032MLP0CRO000000VS5489BTVSIO88SN": {
    "competition": "FS/FJ/K-FS/M/1",
    "festival": true,
