@@ -46,6 +46,9 @@ Zwischen 23 und 7 Uhr wird nicht nach nachgetragenen Ergebnissen gefragt (laufen
 ## Datenquellen bei bfv.de (alles inoffiziell, kann jederzeit brechen)
 
 - **Teams:** Links `/mannschaften/{slug}/{id}` auf `/vereine/{club_slug}/{club_id}`.
+- **Hallen-Teams:** Für die Hallenrunde legt der BFV eigene Mannschaften an. Die der Jugend heißen
+  teils nur wie der Verein (U17 in der Halle: „TSV Großhadern“). `team_label` nimmt dann die
+  Altersklasse aus dem Wettbewerb („HKM München VR5 U17“ → `U17`), sonst hieße das Team „Erste“.
 - **Spielplan:** `/partial/mannschaftsprofil/spielplan/{teamId}/alle`, normales HTML
   (Blöcke `bfv-spieltag-eintrag`), Namen und Zeiten im Klartext.
 - **Spielseite:** `/ergebnisse/spiel/-/{matchId}`, Next.js-Seite. Die Daten stecken in
@@ -137,7 +140,7 @@ Am Ende jeder abgeschlossenen Aufgabe (nicht bei reinen Fragen): Ist der Ordner 
   (Stromsparmodus, Hintergrundaktualisierung). Falls das anhält, ist Telegram die Alternative.
 - **Tests sind nur Simulationen.** `tests/` und `sample/` sind eingecheckt (mit eigener README),
   erzeugte Dateien stehen in `.gitignore`. Die Skripte ersetzen Uhr, `time.sleep` und die
-  BFV-Abrufe und spielen ganze Spieltage durch; nur `test_two_tickers.py` prüft sich selbst.
+  BFV-Abrufe und spielen ganze Spieltage durch; nur `test_two_tickers.py` und `test_labels.py` prüfen sich selbst.
   Nächster Schritt: in pytest mit festen Erwartungen überführen.
 
 ## Geparkt (erst auf Zuruf)
