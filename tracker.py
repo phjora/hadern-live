@@ -95,7 +95,14 @@ def discover_teams(club_slug: str, club_id: str) -> list[dict]:
     return teams
 
 
-def team_label(name: str, cfg: dict) -> str:
+def team_label(name: str, cfg: dict, competition: str = "") -> str:
+    # Hallen-Teams der Jugend heißen beim BFV teils nur wie der Verein ("TSV Großhadern"),
+    # obwohl es z. B. die U17 ist. Dann nennt nur der Wettbewerb die Altersklasse.
+    if not re.search(r"\bU ?\d{1,2}\b", name):
+        age = re.search(r"\bU ?(\d{1,2})\b", competition or "")
+        if age and 7 <= int(age.group(1)) <= 19:
+            number = re.search(r"\s(\d)$", name)
+            return f"U{age.group(1)}" + (f" {number.group(1)}" if number else "")
     labels = cfg.get("labels", {})
     if name in labels:
         return labels[name]
@@ -650,7 +657,7 @@ def refresh_schedule(cfg: dict, state: dict):
             g = games.setdefault(ev["id"], {})
             g.update(ev)
             g["team"] = team["name"]
-            g["team_label"] = team_label(team["name"], cfg)
+            g["team_label"] = team_label(team["name"], cfg, g.get("competition", ""))
             g["festival"] = is_festival(g, cfg)
             g.setdefault("st", {"goals": []})
         time.sleep(0.3)
