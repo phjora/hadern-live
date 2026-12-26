@@ -2187,6 +2187,134 @@
    },
    "team": "(SG) Neuhadern",
    "team_label": "SG) Neuhadern"
+  },
+  "0334GLR7GG000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (Gruppe)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "SV WB Allianz München 2",
+   "home_plan": "TSV Großhadern U12 (FB, DJ)",
+   "id": "0334GLR7GG000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T13:54:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "TSV Großhadern U12 (FB, DJ) – SV WB Allianz München 2",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
+  },
+  "0334GLR7HO000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (Gruppe)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "FC Rot-Weiß Oberföhring U12 3 (FB, DJ)",
+   "home_plan": "TSV Großhadern U12 (FB, DJ)",
+   "id": "0334GLR7HO000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T14:42:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "TSV Großhadern U12 (FB, DJ) – FC Rot-Weiß Oberföhring U12 3 (FB, DJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
+  },
+  "0334GLR7JS000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (Gruppe)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern U12 (FB, DJ)",
+   "home_plan": "TSV Gilching/Argelsried U12 II (FB, DJ)",
+   "id": "0334GLR7JS000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T15:42:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "TSV Gilching/Argelsried U12 II (FB, DJ) – TSV Großhadern U12 (FB, DJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
+  },
+  "0334GPEHN4000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (KK)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern U12 (FB, DJ)",
+   "home_plan": "FC Biberg U12 2 (FB, DJ)",
+   "id": "0334GPEHN4000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T08:16:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "FC Biberg U12 2 (FB, DJ) – TSV Großhadern U12 (FB, DJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
+  },
+  "0334GPEHOS000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (KK)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "SV Wacker Burghausen 3 (FB, DJ)",
+   "home_plan": "TSV Großhadern U12 (FB, DJ)",
+   "id": "0334GPEHOS000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T09:20:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "TSV Großhadern U12 (FB, DJ) – SV Wacker Burghausen 3 (FB, DJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
+  },
+  "0334GPEHQG000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (KK)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Großhadern U12 (FB, DJ)",
+   "home_plan": "FC Alte Haide-DSC U12 2 (FB, DJ)",
+   "id": "0334GPEHQG000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T10:08:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "FC Alte Haide-DSC U12 2 (FB, DJ) – TSV Großhadern U12 (FB, DJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
+  },
+  "0334GPEHRC000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (KK)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "SV Italia 1965 München U12 2 (FB, DJ)",
+   "home_plan": "TSV Großhadern U12 (FB, DJ)",
+   "id": "0334GPEHRC000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T10:40:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "TSV Großhadern U12 (FB, DJ) – SV Italia 1965 München U12 2 (FB, DJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
+  },
+  "0334GPEHSC000000VS5489BTVUE3G84H": {
+   "competition": "WBAM Hallen COPA U12 (KK)",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "SV WB Allianz München U12 (FB, DJ)",
+   "home_plan": "TSV Großhadern U12 (FB, DJ)",
+   "id": "0334GPEHSC000000VS5489BTVUE3G84H",
+   "kickoff": "2027-01-04T11:12:00+00:00",
+   "location": "Grundschule am Bauhausplatz, Sporthalle | Gertrud-Grunow-Str. 51 | 80807 München",
+   "pairing": "TSV Großhadern U12 (FB, DJ) – SV WB Allianz München U12 (FB, DJ)",
+   "st": {
+    "goals": []
+   },
+   "team": "TSV Großhadern U12",
+   "team_label": "U12"
   }
  },
  "teams": [
