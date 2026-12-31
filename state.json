@@ -2140,6 +2140,22 @@
    "team": "(SG) Neuhadern",
    "team_label": "SG) Neuhadern"
   },
+  "033356PLKC000000VS5489BUVVI69V28": {
+   "competition": "1. Kreismeisterschaft Halle Herren Ü32 Kreis München",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "FC Hochbrück",
+   "home_plan": "(SG) Neuhadern",
+   "id": "033356PLKC000000VS5489BUVVI69V28",
+   "kickoff": "2027-01-10T13:45:00+00:00",
+   "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
+   "pairing": "(SG) Neuhadern – FC Hochbrück",
+   "st": {
+    "goals": []
+   },
+   "team": "(SG) Neuhadern",
+   "team_label": "SG) Neuhadern"
+  },
   "033356PLL0000000VS5489BUVVI69V28": {
    "competition": "1. Kreismeisterschaft Halle Herren Ü32 Kreis München",
    "festival": false,
@@ -2156,16 +2172,32 @@
    "team": "(SG) Neuhadern",
    "team_label": "SG) Neuhadern"
   },
+  "033356PLLK000000VS5489BUVVI69V28": {
+   "competition": "1. Kreismeisterschaft Halle Herren Ü32 Kreis München",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "(SG) Neuhadern",
+   "home_plan": "SV München West",
+   "id": "033356PLLK000000VS5489BUVVI69V28",
+   "kickoff": "2027-01-10T14:45:00+00:00",
+   "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
+   "pairing": "SV München West – (SG) Neuhadern",
+   "st": {
+    "goals": []
+   },
+   "team": "(SG) Neuhadern",
+   "team_label": "SG) Neuhadern"
+  },
   "033356PLN8000000VS5489BUVVI69V28": {
    "competition": "1. Kreismeisterschaft Halle Herren Ü32 Kreis München",
    "festival": false,
    "festival_hint": false,
-   "guest_plan": "SV Istiklal München",
-   "home_plan": "(SG) Neuhadern",
+   "guest_plan": "(SG) Neuhadern",
+   "home_plan": "SV Waldperlach",
    "id": "033356PLN8000000VS5489BUVVI69V28",
    "kickoff": "2027-01-10T15:45:00+00:00",
    "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
-   "pairing": "(SG) Neuhadern – SV Istiklal München",
+   "pairing": "SV Waldperlach – (SG) Neuhadern",
    "st": {
     "goals": []
    },
@@ -2182,6 +2214,22 @@
    "kickoff": "2027-01-10T16:45:00+00:00",
    "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
    "pairing": "FC Hochbrück – (SG) Neuhadern",
+   "st": {
+    "goals": []
+   },
+   "team": "(SG) Neuhadern",
+   "team_label": "SG) Neuhadern"
+  },
+  "033356PLP8000000VS5489BUVVI69V28": {
+   "competition": "1. Kreismeisterschaft Halle Herren Ü32 Kreis München",
+   "festival": false,
+   "festival_hint": false,
+   "guest_plan": "TSV Fürstenfeldbruck West",
+   "home_plan": "(SG) Neuhadern",
+   "id": "033356PLP8000000VS5489BUVVI69V28",
+   "kickoff": "2027-01-10T17:30:00+00:00",
+   "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
+   "pairing": "(SG) Neuhadern – TSV Fürstenfeldbruck West",
    "st": {
     "goals": []
    },
