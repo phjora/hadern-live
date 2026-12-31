@@ -2192,12 +2192,12 @@
    "competition": "1. Kreismeisterschaft Halle Herren Ü32 Kreis München",
    "festival": false,
    "festival_hint": false,
-   "guest_plan": "SV Istiklal München",
-   "home_plan": "(SG) Neuhadern",
+   "guest_plan": "(SG) Neuhadern",
+   "home_plan": "SV Waldperlach",
    "id": "033356PLN8000000VS5489BUVVI69V28",
    "kickoff": "2027-01-10T15:45:00+00:00",
    "location": "Sporthalle | Schleißheimer Str. 34 | 85748 Garching b. München",
-   "pairing": "(SG) Neuhadern – SV Istiklal München",
+   "pairing": "SV Waldperlach – (SG) Neuhadern",
    "st": {
     "goals": []
    },
